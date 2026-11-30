@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-11-30](2026-11/2026-11-30.md) | Reneil's 1 h pass on gb202-preview e4ce7ebb, image release-d17efdd, 4x RTX PRO 6000 at 450 W, RO=1,  |
 | [2026-11-29](2026-11/2026-11-29.md) | JCartu released WARMIND Qwen3.8-Flash-Next in NVFP4 and CSF, with Flare v0.4.1 gb202/CSF cores for T |
 | [2026-11-28](2026-11/2026-11-28.md) | StevTW reported a panic at policy.rs line 446 with the message “terminal retirement has a start time |
 | [2026-11-27](2026-11/2026-11-27.md) | JCartu reported hyperflare-inference issue #517 covers the Xid 31 failure in Qwen _checkpoint_pages  |

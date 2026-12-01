@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-01](2026-12/2026-12-01.md) | DeepSeek V4.1 Flash 1017 TP4 on 4x DGX Spark gb10 was reported at 8.6K-11.5K tok/s prefill from 8K t |
 | [2026-11-30](2026-11/2026-11-30.md) | Reneil's 1 h pass on gb202-preview e4ce7ebb, image release-d17efdd, 4x RTX PRO 6000 at 450 W, RO=1,  |
 | [2026-11-29](2026-11/2026-11-29.md) | JCartu released WARMIND Qwen3.8-Flash-Next in NVFP4 and CSF, with Flare v0.4.1 gb202/CSF cores for T |
 | [2026-11-28](2026-11/2026-11-28.md) | StevTW reported a panic at policy.rs line 446 with the message “terminal retirement has a start time |

@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-04](2026-12/2026-12-04.md) | Two RTX PRO 6000 Blackwell cards failed identically during a b12x FLARE export (hyperflare-recipes m |
 | [2026-12-03](2026-12/2026-12-03.md) | X1 traced a pipelined-prefill deadlock in hyperflare-recipes/hyperflare_recipes/recipes/qwen38/decod |
 | [2026-12-02](2026-12/2026-12-02.md) | luke described Ergo as a 1.1T-parameter MoE with 55B active parameters: 64 layers, 262,144-token voc |
 | [2026-12-01](2026-12/2026-12-01.md) | DeepSeek V4.1 Flash 1017 TP4 on 4x DGX Spark gb10 was reported at 8.6K-11.5K tok/s prefill from 8K t |

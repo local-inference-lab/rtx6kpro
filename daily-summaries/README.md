@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-05](2026-12/2026-12-05.md) | WARMIND Qwen3.8-Flash-Next DUO FLARE gb202 exports are published for SM120 tp1/tp2/tp4, built on Qwe |
 | [2026-12-04](2026-12/2026-12-04.md) | Two RTX PRO 6000 Blackwell cards failed identically during a b12x FLARE export (hyperflare-recipes m |
 | [2026-12-03](2026-12/2026-12-03.md) | X1 traced a pipelined-prefill deadlock in hyperflare-recipes/hyperflare_recipes/recipes/qwen38/decod |
 | [2026-12-02](2026-12/2026-12-02.md) | luke described Ergo as a 1.1T-parameter MoE with 55B active parameters: 64 layers, 262,144-token voc |

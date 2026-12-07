@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-07](2026-12/2026-12-07.md) | WARMIND-Qwen4-35B-A3B-DUO v3 TP2 released to Hugging Face for 2x RTX PRO 6000 Blackwell 96 GiB SM120 |
 | [2026-12-06](2026-12/2026-12-06.md) | Brandonmusic's TP4 NVFP4 Kimi-K3.1-Pro POC on 4x RTX PRO 6000 Blackwell, 503 GiB DDR5 and one Gen5 N |
 | [2026-12-05](2026-12/2026-12-05.md) | WARMIND Qwen3.8-Flash-Next DUO FLARE gb202 exports are published for SM120 tp1/tp2/tp4, built on Qwe |
 | [2026-12-04](2026-12/2026-12-04.md) | Two RTX PRO 6000 Blackwell cards failed identically during a b12x FLARE export (hyperflare-recipes m |

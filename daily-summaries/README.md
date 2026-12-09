@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-09](2026-12/2026-12-09.md) | BoxTops4Coochie released TP3 recipe tp3-20261208: reported prefill ~64k tok/s at 450 W and 72–73k at |
 | [2026-12-08](2026-12/2026-12-08.md) | Production C64 gb202 core on 4x RTX PRO 6000 Max-Q at 325 W: 72k requests, p50 TTFT 1.2 s, p95 28.7  |
 | [2026-12-07](2026-12/2026-12-07.md) | WARMIND-Qwen4-35B-A3B-DUO v3 TP2 released to Hugging Face for 2x RTX PRO 6000 Blackwell 96 GiB SM120 |
 | [2026-12-06](2026-12/2026-12-06.md) | Brandonmusic's TP4 NVFP4 Kimi-K3.1-Pro POC on 4x RTX PRO 6000 Blackwell, 503 GiB DDR5 and one Gen5 N |

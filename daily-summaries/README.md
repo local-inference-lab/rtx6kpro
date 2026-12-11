@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-11](2026-12/2026-12-11.md) | dal_ai_llama reported that on 2x RTX PRO 6000 96GB, TP2, 128GB RAM, Gen5 x16, P2P/ReBAR, DeepSeek V4 |
 | [2026-12-10](2026-12/2026-12-10.md) | On DGX Station GB300 OpenBMC build S4290011T0.i08, ebfio reports vsloshd is static-only: adding an R |
 | [2026-12-09](2026-12/2026-12-09.md) | BoxTops4Coochie released TP3 recipe tp3-20261208: reported prefill ~64k tok/s at 450 W and 72–73k at |
 | [2026-12-08](2026-12/2026-12-08.md) | Production C64 gb202 core on 4x RTX PRO 6000 Max-Q at 325 W: 72k requests, p50 TTFT 1.2 s, p95 28.7  |

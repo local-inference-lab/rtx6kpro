@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-13](2026-12/2026-12-13.md) | Flare commit 1204b6d1 on Ubuntu 6.8/Proxmox with 2x RTX PRO 6000 96GB stalled registering a 189.84Gi |
 | [2026-12-12](2026-12/2026-12-12.md) | Gradient Dissent released derpk31duo, supporting Kimi K3 inference across two DGX stations. The rele |
 | [2026-12-11](2026-12/2026-12-11.md) | dal_ai_llama reported that on 2x RTX PRO 6000 96GB, TP2, 128GB RAM, Gen5 x16, P2P/ReBAR, DeepSeek V4 |
 | [2026-12-10](2026-12/2026-12-10.md) | On DGX Station GB300 OpenBMC build S4290011T0.i08, ebfio reports vsloshd is static-only: adding an R |

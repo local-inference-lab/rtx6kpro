@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-14](2026-12/2026-12-14.md) | WARMIND-1017 1.4 DUO CSF ('Duo Squared') released as a 482 GiB download for 4x and 3x RTX PRO 6000 v |
 | [2026-12-13](2026-12/2026-12-13.md) | Flare commit 1204b6d1 on Ubuntu 6.8/Proxmox with 2x RTX PRO 6000 96GB stalled registering a 189.84Gi |
 | [2026-12-12](2026-12/2026-12-12.md) | Gradient Dissent released derpk31duo, supporting Kimi K3 inference across two DGX stations. The rele |
 | [2026-12-11](2026-12/2026-12-11.md) | dal_ai_llama reported that on 2x RTX PRO 6000 96GB, TP2, 128GB RAM, Gen5 x16, P2P/ReBAR, DeepSeek V4 |

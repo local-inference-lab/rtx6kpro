@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-16](2026-12/2026-12-16.md) | Sentdex reported DSV41F-1017 switches wedging under TP4 Gen5 while TP3 Gen5 and TP4 Gen4 worked, and |
 | [2026-12-15](2026-12/2026-12-15.md) | A Hugging Face repository is available for DeepSeek-V4.1-Flash-1214; deepseek-flash is served by Dee |
 | [2026-12-14](2026-12/2026-12-14.md) | WARMIND-1017 1.4 DUO CSF ('Duo Squared') released as a 482 GiB download for 4x and 3x RTX PRO 6000 v |
 | [2026-12-13](2026-12/2026-12-13.md) | Flare commit 1204b6d1 on Ubuntu 6.8/Proxmox with 2x RTX PRO 6000 96GB stalled registering a 189.84Gi |

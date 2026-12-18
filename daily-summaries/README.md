@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-18](2026-12/2026-12-18.md) | JCartu published WARMIND-1214 DUO CSF v2.1: one Ed25519-signed742.4GiB core packing five4x/3x96GB de |
 | [2026-12-17](2026-12/2026-12-17.md) | WARMIND-1214-DUO-FLARE-gb202 v2.0 released on Flare v0.7.5 as one signed 481.22 GiB unified tp4+tp3  |
 | [2026-12-16](2026-12/2026-12-16.md) | Sentdex reported DSV41F-1017 switches wedging under TP4 Gen5 while TP3 Gen5 and TP4 Gen4 worked, and |
 | [2026-12-15](2026-12/2026-12-15.md) | A Hugging Face repository is available for DeepSeek-V4.1-Flash-1214; deepseek-flash is served by Dee |

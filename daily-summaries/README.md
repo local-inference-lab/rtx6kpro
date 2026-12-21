@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-21](2026-12/2026-12-21.md) | WARMIND-1214 DUO CSF v3.0 (jcartu/WARMIND-1214-DUO-FLARE-gb202) released on Flare v0.7.7 as a 489.2G |
 | [2026-12-20](2026-12/2026-12-20.md) | WARMIND NemoChonk-Flash 422B (24B active, 1M context, Pixtral vision) released for 4x96GB. Online MX |
 | [2026-12-18](2026-12/2026-12-18.md) | JCartu published WARMIND-1214 DUO CSF v2.1: one Ed25519-signed742.4GiB core packing five4x/3x96GB de |
 | [2026-12-17](2026-12/2026-12-17.md) | WARMIND-1214-DUO-FLARE-gb202 v2.0 released on Flare v0.7.5 as one signed 481.22 GiB unified tp4+tp3  |

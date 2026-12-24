@@ -10,6 +10,7 @@ Each highlight links directly to the relevant Discord message.
 
 | Date | Highlights |
 |------|
+| [2026-12-24](2026-12/2026-12-24.md) | JCartu reported IsoIndex commit 0d1c233 cut DSA64 runtime 24-36% on RTX 5090 and RTX PRO 6000 and be |
 | [2026-12-23](2026-12/2026-12-23.md) | Audited SWE-bench Verified rerun with DeepSeek-V4.1-Flash-1214 and WARMIND-1214 DUO v3.5: 60 officia |
 | [2026-12-22](2026-12/2026-12-22.md) | Hugh released ds41-1214-sm89-sm121-v2 for DeepSeek-V4.1-Flash-1214. Reported SM89 8×RTX 4090 D TP8 3 |
 | [2026-12-21](2026-12/2026-12-21.md) | WARMIND-1214 DUO CSF v3.0 (jcartu/WARMIND-1214-DUO-FLARE-gb202) released on Flare v0.7.7 as a 489.2G |
